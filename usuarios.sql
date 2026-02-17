@@ -1,0 +1,7 @@
+CREATE DATABASE IF NOT EXISTS examen_react;
+USE examen_react;
+
+CREATE TABLE IF NOT EXISTS usuarios (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nombre VARCHAR(60) NOT NULL
+);

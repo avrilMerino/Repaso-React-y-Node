@@ -1,0 +1,21 @@
+Front (React con rutas)
+    / Home: “Testimonios” (componente + props) estilo freeCodeCamp.
+    /contador Contador + historial (useState) + useEffect para “autoguardar historial” o para “document.title”.
+    /reloj Hora por países (España base + selector Portugal/Australia/Argentina).
+    /usuarios CRUD MySQL (axios): listar / crear / editar / borrar.
+    /upload Subida de imagen (axios + FormData) y mostrar la imagen que devuelve el servidor.
+
+Back (Node/Express)
+
+    GET /api/usuarios
+    POST /api/usuarios
+    PUT /api/usuarios/:id
+    DELETE /api/usuarios/:id
+    POST /api/upload (Multer) → devuelve { filename, url }
+
+1 Arrancar el servidor:   npm run dev
+
+DENTRO DE BACKEND npm install express mysql2 cors multer
+
+levantar servidor  node index.js
+levantar fronted npm run dev 
